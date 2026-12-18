@@ -1,5 +1,5 @@
 {% set name = "stochatreat" %}
-{% set version = "0.2.5" %}
+{% set version = "0.3.0" %}
 {% set python_min = "3.10" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 000b95f6997b7fdc67c3cf52461e44f77123d3f1546065d9d1855957c91e1fb2
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: d8641e62958bdd50ca6d01ef307946957d3c9ffd6280fac4deeb817994bf5080
 build:
   noarch: python
   number: 0

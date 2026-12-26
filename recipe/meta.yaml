@@ -19,6 +19,7 @@ requirements:
     - python {{ python_min }}
     - pip
     - hatch
+    - hatchling
     - hatch-vcs
     - pandas
     - numpy
@@ -26,7 +27,7 @@ requirements:
     - python >={{ python_min }}
     - pip
     - hatch
-    - pandas
+    - pandas >=2.3
     - numpy
 
 test:
